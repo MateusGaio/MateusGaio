@@ -1,16 +1,27 @@
-## Oi, eu sou o Mateus.
+![Mateus Gaio — an animated skyline at dusk](assets/skyline.svg)
 
-Estudo Engenharia de Software na UTFPR e trabalho com MLOps na Subbase. Gosto de mexer com modelos que rodam no meu computador e de fazer ferramentas pra coisas do dia a dia. Uma delas acabou no rádio do carro.
+Hey, I'm Mateus. I study Software Engineering at UTFPR and work in MLOps at Subbase. After hours, I like running models locally and tinkering with old hardware. Sometimes that means getting a playlist onto a USB stick so the car stereo can read it.
 
-[Me chama no LinkedIn](https://www.linkedin.com/in/mateus-gaio-valle-321abc)
+[Say hi on LinkedIn](https://www.linkedin.com/in/mateus-gaio-valle-321abc)
 
-### Do GitHub pro porta-luvas
+### [SpotPy](https://github.com/MateusGaio/SpotpyDownloader)
 
-O [**SpotPy**](https://github.com/MateusGaio/SpotpyDownloader) pega uma playlist do Spotify ou do YouTube Music e sincroniza as faixas com um pendrive. Até o rádio antigo do carro consegue ler os MP3s. Na próxima viagem, só precisa copiar o que entrou de novo.
+A Python CLI for the glove box. It syncs Spotify and YouTube Music playlists to a USB drive, tags the MP3s for older car stereos, and skips the tracks you already have.
 
-[![Abrir o SpotPy — rádio de carro com o nome do projeto no visor](https://raw.githubusercontent.com/MateusGaio/MateusGaio/main/assets/spotpy-radio.svg)](https://github.com/MateusGaio/SpotpyDownloader)
+<a href="https://github.com/MateusGaio/SpotpyDownloader"><img src="assets/spotpy-radio.svg" width="720" alt="Open SpotPy. Its name lights up on a car stereo beside a moving equalizer."></a>
 
-### Também estou mexendo com
+### [Obspace](https://github.com/MateusGaio/Obspace)
 
-- [**Obspace**](https://github.com/MateusGaio/Obspace) — um jeito de explorar minhas notas do Obsidian em 3D e conversar com elas usando o Ollama.
-- [**Blackwall**](https://github.com/MateusGaio/Blackwall) — um app desktop que estou construindo pra trabalhar com arquivos, modelos e agentes no mesmo lugar.
+My Obsidian notes as a 3D graph. I can follow a link from one note to the next, then ask a local model about what I'm reading. Ollama handles the chat on my machine.
+
+<a href="https://github.com/MateusGaio/Obspace"><img src="assets/obspace-vault.svg" width="720" alt="Open Obspace. Light travels between connected notes in a vault graph."></a>
+
+### [Blackwall](https://github.com/MateusGaio/Blackwall) · `WIP`
+
+I'm building a desktop workspace where local models and agents can work with files on my machine.
+
+### On GitHub
+
+[![GitHub followers](https://img.shields.io/github/followers/MateusGaio?style=flat-square&label=Followers&labelColor=171627&color=70e8dc)](https://github.com/MateusGaio?tab=followers)
+[![Latest SpotPy commit](https://img.shields.io/github/last-commit/MateusGaio/SpotpyDownloader?style=flat-square&label=SpotPy%20commit&labelColor=171627&color=ffc878)](https://github.com/MateusGaio/SpotpyDownloader/commits)
+[![Obspace's most-used language](https://img.shields.io/github/languages/top/MateusGaio/Obspace?style=flat-square&label=Obspace&labelColor=171627&color=c59aff)](https://github.com/MateusGaio/Obspace)

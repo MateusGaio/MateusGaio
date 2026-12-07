@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="168" viewBox="0 0 680 168" role="img" aria-labelledby="title">
-<title id="title">SpotPy — rádio automotivo com visor âmbar e equalizador animado</title>
+<title id="title">SpotPy — car stereo with an amber display and animated equalizer</title>
 <defs>
-  <linearGradient id="metal" x2=".14" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#494a49"/><stop offset=".18" stop-color="#383a3a"/><stop offset="1" stop-color="#242727"/></linearGradient>
+  <linearGradient id="metal" x2=".14" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#454253"/><stop offset=".18" stop-color="#302d3d"/><stop offset="1" stop-color="#201d2b"/></linearGradient>
   <radialGradient id="dial" cx=".32" cy=".25" r=".9"><stop stop-color="#626462"/><stop offset=".72" stop-color="#363938"/><stop offset="1" stop-color="#202222"/></radialGradient>
   <pattern id="mesh" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#dda968" opacity=".15"/></pattern>
   <style>.bar{transform-box:fill-box;transform-origin:center bottom}@media (prefers-reduced-motion:no-preference){.bar{animation:meter 1.45s ease-in-out infinite alternate}@keyframes meter{from{transform:scaleY(.48)}to{transform:scaleY(1)}}}</style>
 </defs>
 <rect x="2" y="3" width="676" height="162" rx="15" fill="#141616"/>
-<rect x="5" y="6" width="670" height="154" rx="12" fill="url(#metal)" stroke="#646662"/>
+<rect x="5" y="6" width="670" height="154" rx="12" fill="url(#metal)" stroke="#70607e"/>
 <path d="M26 18h628M26 148h628" stroke="#141615"/>
 <g fill="#1b1d1d" stroke="#555855"><rect x="122" y="24" width="472" height="102" rx="7"/><rect x="130" y="31" width="456" height="87" rx="4" fill="#211a12" stroke="#0e100e"/></g>
 <rect x="133" y="34" width="450" height="81" fill="url(#mesh)"/>
