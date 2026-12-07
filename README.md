@@ -16,6 +16,10 @@ My Obsidian notes as a 3D graph. I can follow a link from one note to the next, 
 
 <a href="https://github.com/MateusGaio/Obspace"><img src="assets/obspace-vault.svg" width="720" alt="Open Obspace. Light travels between connected notes in a vault graph."></a>
 
+### AI Dentro · Coming soon
+
+<img src="assets/ai-dentro-coming-soon.png" width="720" alt="AI Dentu — coming soon.">
+
 ### [Blackwall](https://github.com/MateusGaio/Blackwall) · `WIP`
 
 I'm building a desktop workspace where local models and agents can work with files on my machine.
