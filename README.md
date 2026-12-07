@@ -1,20 +1,16 @@
-# ![Mateus Gaio Valle](profile.png)
+## Oi, eu sou o Mateus.
 
-## Selected Projects
+Estudo Engenharia de Software na UTFPR e trabalho com MLOps na Subbase. Gosto de mexer com modelos que rodam no meu computador e de fazer ferramentas pra coisas do dia a dia. Uma delas acabou no rádio do carro.
 
-### [SpotPy](https://github.com/MateusGaio/SpotpyDownloader) · `Python CLI`
+[Me chama no LinkedIn](https://www.linkedin.com/in/mateus-gaio-valle-321abc)
 
-Sync Spotify and YouTube Music playlists to USB drives for older car stereos.
+### Do GitHub pro porta-luvas
 
-### [Obspace](https://github.com/MateusGaio/Obspace) · `Electron / React`
+O [**SpotPy**](https://github.com/MateusGaio/SpotpyDownloader) pega uma playlist do Spotify ou do YouTube Music e sincroniza as faixas com um pendrive. Até o rádio antigo do carro consegue ler os MP3s. Na próxima viagem, só precisa copiar o que entrou de novo.
 
-Explore an Obsidian vault as a 3D graph and chat with local models through Ollama.
+[![Abrir o SpotPy — rádio de carro com o nome do projeto no visor](https://raw.githubusercontent.com/MateusGaio/MateusGaio/main/assets/spotpy-radio.svg)](https://github.com/MateusGaio/SpotpyDownloader)
 
-[**Blackwall**](https://github.com/MateusGaio/Blackwall) · `WIP`  
-A local-first desktop workspace for AI models and agents.
+### Também estou mexendo com
 
-## About
-
-I work in Machine Learning Operations (MLOps) at **Subbase** and study **Software Engineering** at **UTFPR**, currently in my second semester.
-
-[LinkedIn ↗](https://www.linkedin.com/in/mateus-gaio-valle-321abc)
+- [**Obspace**](https://github.com/MateusGaio/Obspace) — um jeito de explorar minhas notas do Obsidian em 3D e conversar com elas usando o Ollama.
+- [**Blackwall**](https://github.com/MateusGaio/Blackwall) — um app desktop que estou construindo pra trabalhar com arquivos, modelos e agentes no mesmo lugar.
