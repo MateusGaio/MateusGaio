@@ -18,7 +18,9 @@ My Obsidian notes as a 3D graph. I can follow a link from one note to the next, 
 
 ### AI Dentro · Coming soon
 
-<img src="assets/ai-dentro-coming-soon.png" width="720" alt="AI Dentu — coming soon.">
+<img src="assets/ai-dentro-coming-soon.png" width="720" alt="Aí dentu — coming soon. The meme’s familiar caricature reaches out beside a sound wave.">
+
+“Aí dentu” is a Brazilian meme for those moments when an innocent sentence suddenly sounds like a double entendre. It gave us the idea for AI Dentro. What if a soundboard could catch the joke on its own? We’re building a local app that listens for those moments in Brazilian Portuguese and plays a sound effect.
 
 ### [Blackwall](https://github.com/MateusGaio/Blackwall) · `WIP`
 
