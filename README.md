@@ -1,4 +1,4 @@
-![Mateus Gaio — an animated skyline at dusk](assets/skyline.svg)
+![Mateus Gaio — MLOps and Software Engineering](assets/skyline.svg)
 
 Hey, I'm Mateus. I study Software Engineering at UTFPR and work in MLOps at Subbase. After hours, I like running models locally and tinkering with old hardware. Sometimes that means getting a playlist onto a USB stick so the car stereo can read it.
 
